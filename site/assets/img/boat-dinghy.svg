@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Single-handed dinghy illustration">
+  <path d="M0 132h320v6H0z" fill="#1b7f9e" opacity=".25"/>
+  <path d="M150 128V22l58 106z" fill="#ffffff" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M144 22l-34 106h30z" fill="#f2f7fa" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M148 22v106" stroke="#8fa6b6" stroke-width="3"/>
+  <path d="M96 128h132c-8 16-22 24-46 24h-36c-26 0-42-8-50-24z" fill="#0b2545"/>
+  <path d="M96 128h132l-4 8H100z" fill="#e4572e"/>
+  <circle cx="126" cy="120" r="8" fill="#f2c3a2"/>
+  <path d="M118 130c0-7 4-11 8-11s8 4 8 11z" fill="#37b3c9"/>
+  <path d="M40 144c40 8 90 8 130 2s70-6 110 4" stroke="#1b7f9e" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

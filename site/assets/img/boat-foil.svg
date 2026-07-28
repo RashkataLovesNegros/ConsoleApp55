@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Wing foiler flying above the water">
+  <path d="M0 138h320v6H0z" fill="#1b7f9e" opacity=".25"/>
+  <path d="M92 60c30-30 78-34 106-14-26 6-52 22-72 44z" fill="#37b3c9" stroke="#1b7f9e" stroke-width="2"/>
+  <path d="M198 46c8 18 2 40-16 52-6-18-12-34-20-38z" fill="#f2b544" stroke="#d59a2e" stroke-width="2"/>
+  <path d="M98 62l84 32" stroke="#0b2545" stroke-width="3"/>
+  <g>
+    <circle cx="150" cy="92" r="9" fill="#a56b45"/>
+    <path d="M142 112c0-10 4-14 8-14s8 4 8 14z" fill="#e4572e"/>
+    <path d="M150 112l-6 14h5l4-8 4 8h5l-6-14z" fill="#13315c"/>
+    <path d="M142 100l-38-8M158 100l30-6" stroke="#a56b45" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M112 126h72c2 0 3 2 1 4-8 4-56 4-74 0-2-2 0-4 1-4z" fill="#0b2545"/>
+  <path d="M146 130v14h6v-14z" fill="#13315c"/>
+  <path d="M132 144h34l-6 6h-22z" fill="#13315c"/>
+  <path d="M40 150c48 6 96 6 140 0s76-4 116 4" stroke="#1b7f9e" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

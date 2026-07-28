@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Offshore racing yacht heeling with crew on the rail">
+  <path d="M0 134h320v6H0z" fill="#1b7f9e" opacity=".25"/>
+  <g transform="rotate(-8 160 124)">
+    <path d="M162 118V8l70 110z" fill="#ffffff" stroke="#c9d8e2" stroke-width="2"/>
+    <path d="M156 8l-42 110h38z" fill="#eef4f8" stroke="#c9d8e2" stroke-width="2"/>
+    <path d="M160 8v110" stroke="#8fa6b6" stroke-width="3"/>
+    <path d="M186 30l34 62-40-20z" fill="#e4572e" opacity=".9"/>
+    <path d="M58 118h206c-4 18-28 28-66 28h-74c-38 0-62-10-66-28z" fill="#0b2545"/>
+    <path d="M58 118h206l-3 8H61z" fill="#e4572e"/>
+    <g>
+      <circle cx="86" cy="110" r="6" fill="#f2c3a2"/><path d="M80 118c0-5 3-8 6-8s6 3 6 8z" fill="#f2b544"/>
+      <circle cx="106" cy="110" r="6" fill="#a56b45"/><path d="M100 118c0-5 3-8 6-8s6 3 6 8z" fill="#f2b544"/>
+      <circle cx="126" cy="110" r="6" fill="#f2c3a2"/><path d="M120 118c0-5 3-8 6-8s6 3 6 8z" fill="#f2b544"/>
+      <circle cx="146" cy="110" r="6" fill="#8a5a3b"/><path d="M140 118c0-5 3-8 6-8s6 3 6 8z" fill="#f2b544"/>
+    </g>
+  </g>
+  <path d="M40 152c48 6 100 6 148 0s70-4 110 4" stroke="#1b7f9e" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M56 138c14-8 32-8 44 2" stroke="#ffffff" stroke-opacity=".7" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

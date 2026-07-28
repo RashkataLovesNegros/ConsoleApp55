@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Portrait illustration of Victoria Stanoev">
+  <defs>
+    <linearGradient id="vsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0e6"/><stop offset="1" stop-color="#dff1f7"/>
+    </linearGradient>
+    <linearGradient id="vsea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b7f9e"/><stop offset="1" stop-color="#0b2545"/>
+    </linearGradient>
+    <clipPath id="vclip"><rect width="300" height="400"/></clipPath>
+  </defs>
+  <g clip-path="url(#vclip)">
+    <rect width="300" height="400" fill="url(#vsky)"/>
+    <circle cx="238" cy="70" r="30" fill="#fff" opacity=".55"/>
+    <path d="M0 268c40-10 70 6 110 0s70-16 110-6 80 4 80 4v134H0z" fill="url(#vsea)"/>
+    <path d="M0 292c50 8 80-6 120-2s70 12 110 6 70-10 70-10v20c-40 8-80 12-120 6s-70-10-110-4-70 8-70 8z" fill="#fff" opacity=".2"/>
+    <!-- distant sail -->
+    <g opacity=".75">
+      <path d="M46 262V206l30 56z" fill="#fff"/>
+      <path d="M40 262h44l-6 8H46z" fill="#0b2545"/>
+    </g>
+    <!-- shoulders -->
+    <path d="M60 400c6-62 40-96 90-96s84 34 90 96z" fill="#e4572e"/>
+    <path d="M124 306h52l-8 30-18 16-18-16z" fill="#f7f2ea"/>
+    <path d="M150 352l-9-8 9-30 9 30z" fill="#0b2545" opacity=".18"/>
+    <!-- neck -->
+    <path d="M132 274h36v40l-18 12-18-12z" fill="#e8b18f"/>
+    <!-- hair back -->
+    <path d="M96 196c0-38 24-64 54-64s54 26 54 64c0 30-4 58-14 74-4 6-10 2-9-6 2-16 3-34-2-44-14 10-46 12-66 2-6 12-4 30-2 44 1 8-5 12-9 6-10-16-6-46-6-76z" fill="#4a2c1c"/>
+    <!-- face -->
+    <ellipse cx="150" cy="204" rx="46" ry="54" fill="#f2c3a2"/>
+    <!-- fringe -->
+    <path d="M104 190c2-34 22-52 46-52s44 18 46 52c-10-16-26-24-46-24s-36 8-46 24z" fill="#5a361f"/>
+    <!-- eyes + smile -->
+    <ellipse cx="132" cy="202" rx="5" ry="6" fill="#22364c"/>
+    <ellipse cx="168" cy="202" rx="5" ry="6" fill="#22364c"/>
+    <path d="M120 188c6-6 16-6 22-1M158 187c6-5 16-5 22 1" stroke="#4a2c1c" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M136 228c8 8 20 8 28 0" stroke="#b2593f" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <path d="M146 210c3 6 5 8 4 10h-6" stroke="#d79c78" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- sunglasses on head -->
+    <g fill="#0b2545" opacity=".85">
+      <rect x="106" y="152" width="34" height="16" rx="7"/>
+      <rect x="160" y="152" width="34" height="16" rx="7"/>
+      <rect x="138" y="157" width="24" height="5" rx="2.5"/>
+    </g>
+    <!-- collar detail -->
+    <path d="M150 372l-14 28h28z" fill="#f7f2ea" opacity=".7"/>
+  </g>
+</svg>

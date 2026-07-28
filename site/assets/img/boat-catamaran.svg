@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Beach catamaran flying a hull">
+  <path d="M0 132h320v6H0z" fill="#1b7f9e" opacity=".25"/>
+  <g transform="rotate(-10 160 120)">
+    <path d="M162 122V16l54 106z" fill="#ffffff" stroke="#c9d8e2" stroke-width="2"/>
+    <path d="M156 16l-28 106h26z" fill="#f2f7fa" stroke="#c9d8e2" stroke-width="2"/>
+    <path d="M160 16v106" stroke="#8fa6b6" stroke-width="3"/>
+    <path d="M96 122h136l-6 8H102z" fill="#37b3c9"/>
+    <path d="M100 130h128c-6 10-18 14-38 14h-52c-20 0-32-4-38-14z" fill="#0b2545"/>
+    <path d="M108 104h112v8H108z" fill="#13315c"/>
+    <circle cx="132" cy="96" r="8" fill="#f2c3a2"/>
+    <path d="M124 106c0-7 4-11 8-11s8 4 8 11z" fill="#e4572e"/>
+  </g>
+  <path d="M32 146c46 8 96 8 140 2s76-6 116 4" stroke="#1b7f9e" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M196 140c10-6 24-6 34 0" stroke="#ffffff" stroke-opacity=".7" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

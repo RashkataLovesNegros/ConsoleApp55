@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact &amp; sign up — VW Sailing</title>
+<meta name="description" content="Sign up for a sailing course, camp or private coaching with Victoria and Wala. Tell us your dates and we will come back within a day.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div id="announce"></div>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>⚓ Learn to sail with Victoria &amp; Wala — beginners welcome, every season</span>
+    <span><a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a> · <a href="mailto:hello@vwsailing.com" data-setting="email">hello@vwsailing.com</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">VW</span>
+      <span><span class="brand__name" data-setting="schoolName">VW Sailing</span><span class="brand__tag">Victoria &amp; Wala</span></span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="training.html">Training</a>
+      <a href="boats.html">Boats</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="camps.html">Camps</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle title="Switch light / dark" aria-label="Switch light or dark theme">☾</button>
+      <button class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+      <a class="btn btn--primary btn--sm" href="#contact-form">Sign up</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--sun)">Sign up</span>
+    <h1>Tell us when you want to sail</h1>
+    <p>Fill this in and one of us — Victoria or Wala, not a call centre — will reply within one working day with dates, a boat and a price.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split" style="align-items:start">
+
+    <div>
+      <form class="card" id="contact-form" novalidate>
+        <h2 style="font-size:1.5rem">Course enquiry</h2>
+        <p class="muted" style="font-size:.93rem">Only your name, email and a short message are needed — but the more you tell us, the better the answer.</p>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Your name *</label>
+            <input id="f-name" name="name" autocomplete="name" placeholder="Maria Ivanova">
+            <p class="error">Please tell us your name.</p>
+          </div>
+          <div class="field">
+            <label for="f-email">Email *</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+            <p class="error">That email address does not look right.</p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-phone">Phone (optional)</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+359 88 000 0000">
+          </div>
+          <div class="field">
+            <label for="f-topic">What are you interested in?</label>
+            <select id="f-topic" name="topic">
+              <option>Taster Day</option>
+              <option selected>Full Training</option>
+              <option>Private Coaching</option>
+              <option>Camp</option>
+              <option>Corporate day</option>
+              <option>Gift voucher</option>
+              <option>Something else</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field hidden" id="camp-field">
+          <label for="f-camp">Which camp?</label>
+          <select id="f-camp" name="camp"><option value="">— Choose a camp —</option></select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-boat">Preferred boat</label>
+            <select id="f-boat" name="boat"><option value="">No preference — advise me</option></select>
+          </div>
+          <div class="field">
+            <label for="f-location">Where would you like to sail?</label>
+            <select id="f-location" name="location"><option value="">No preference</option></select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-start">Preferred start date</label>
+            <input id="f-start" name="startDate" type="date">
+          </div>
+          <div class="field">
+            <label for="f-people">How many of you?</label>
+            <input id="f-people" name="people" type="number" min="1" max="12" value="1">
+            <p class="hint">3+ people get an automatic discount.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-days">How many days? (optional)</label>
+          <input id="f-days" name="days" type="number" min="1" max="30" placeholder="e.g. 3">
+        </div>
+
+        <div class="field">
+          <label for="f-message">Tell us a bit about yourself *</label>
+          <textarea id="f-message" name="message" placeholder="Have you sailed before? Are you booking for children? Any dates that definitely do not work?"></textarea>
+          <p class="error">A sentence or two, please — at least 10 characters.</p>
+        </div>
+
+        <div class="field">
+          <label class="check"><input type="checkbox" id="f-news" name="newsletter"> Email me new course dates and camp openings (about once a month).</label>
+        </div>
+        <div class="field">
+          <label class="check"><input type="checkbox" id="f-consent" name="consent"> I agree that VW Sailing may store these details in order to answer my enquiry. *</label>
+          <p class="error">We need this to be able to reply to you.</p>
+        </div>
+
+        <button class="btn btn--primary btn--block" type="submit">Send my enquiry</button>
+        <p class="muted" style="font-size:.8rem;margin:.9rem 0 0">We answer within one working day. No deposit is taken at this stage and nothing is booked until you confirm.</p>
+      </form>
+
+      <div class="card notice--ok" id="contact-done" hidden>
+        <h2 style="font-size:1.5rem;margin-bottom:.4rem">Thanks, <span data-name>friend</span> — that's with us. ⛵</h2>
+        <p>We have your enquiry and will reply within one working day, usually much sooner. If it is urgent, call <a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a>.</p>
+        <div class="row-actions" style="margin-top:1rem">
+          <button class="btn btn--ghost btn--sm" id="contact-again">Send another enquiry</button>
+          <a class="btn btn--ghost btn--sm" href="camps.html">Browse the camps</a>
+        </div>
+      </div>
+    </div>
+
+    <aside class="grid" style="gap:1.25rem">
+      <div class="card">
+        <h3>Talk to us directly</h3>
+        <dl class="kv" style="font-size:.95rem">
+          <dt>Email</dt><dd><a href="mailto:hello@vwsailing.com" data-setting="email">hello@vwsailing.com</a></dd>
+          <dt>Phone / WhatsApp</dt><dd><a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a></dd>
+          <dt>Home base</dt><dd data-setting="baseCity">Varna, Bulgaria</dd>
+          <dt>Office hours</dt><dd>Mon–Fri 09:00–18:00 EET<br>Weekends: we are on the water</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h3>What happens next</h3>
+        <div class="steps" style="gap:.9rem;margin-top:.8rem">
+          <div class="step"><div><b>We reply</b><p class="muted" style="font-size:.9rem;margin:0">Within one working day, with dates and a firm price.</p></div></div>
+          <div class="step"><div><b>You confirm</b><p class="muted" style="font-size:.9rem;margin:0">A 30% deposit holds your place. Free cancellation up to 14 days before.</p></div></div>
+          <div class="step"><div><b>You sail</b><p class="muted" style="font-size:.9rem;margin:0">Turn up with swimwear and sunscreen. We have everything else.</p></div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Booking for a group?</h3>
+        <p class="muted" style="font-size:.93rem;margin:0">Groups of three or more get an automatic discount, and six or more get 10% off plus a private coach. Company days on keelboats start at €780 for eight people. Put the numbers in the form and we will quote it properly.</p>
+      </div>
+
+      <div class="card" style="background:var(--sand);border-color:var(--sand-2)">
+        <h3>Not ready yet?</h3>
+        <p class="muted" style="font-size:.93rem">Leave your email and we will send new dates and camp openings — about one message a month, no pestering.</p>
+        <form data-newsletter style="display:flex;gap:.5rem;flex-wrap:wrap">
+          <input type="email" required placeholder="you@example.com" aria-label="Your email" style="flex:1;min-width:160px">
+          <button class="btn btn--primary btn--sm" type="submit">Join the list</button>
+        </form>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:#fff">
+          <span class="brand__mark">VW</span>
+          <span><span class="brand__name" data-setting="schoolName">VW Sailing</span><span class="brand__tag" style="color:#8fb4cc">Victoria &amp; Wala</span></span>
+        </div>
+        <p style="font-size:.92rem;margin-top:.8rem;max-width:34ch">Sailing lessons, camps and skipper training since 2016. Home port <span data-setting="baseCity">Varna, Bulgaria</span>.</p>
+      </div>
+      <div><h4>Learn</h4><ul>
+        <li><a href="training.html">Training programme</a></li>
+        <li><a href="boats.html">Our boats</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="camps.html">Camps</a></li>
+      </ul></div>
+      <div><h4>Sail with us</h4><ul>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact.html">Sign up</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="admin.html">Team login</a></li>
+      </ul></div>
+      <div>
+        <h4>Course dates by email</h4>
+        <p style="font-size:.9rem">New dates, camp openings and last-minute places. About one email a month.</p>
+        <form data-newsletter style="display:flex;gap:.5rem;flex-wrap:wrap">
+          <input type="email" required placeholder="you@example.com" aria-label="Your email" style="flex:1;min-width:170px">
+          <button class="btn btn--primary btn--sm" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> VW Sailing. All rights reserved.</span>
+      <span><a href="mailto:hello@vwsailing.com" data-setting="email">hello@vwsailing.com</a> · <a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
