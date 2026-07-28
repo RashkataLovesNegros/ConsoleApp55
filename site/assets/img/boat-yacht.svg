@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Cruising yacht with cabin illustration">
+  <path d="M0 134h320v6H0z" fill="#1b7f9e" opacity=".25"/>
+  <path d="M160 120V10l66 110z" fill="#ffffff" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M154 10l-40 110h36z" fill="#f2f7fa" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M158 10v110" stroke="#8fa6b6" stroke-width="3"/>
+  <path d="M62 120h198c-4 20-28 30-64 30h-70c-36 0-60-10-64-30z" fill="#f7f4ee" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M62 120h198l-3 8H65z" fill="#13315c"/>
+  <path d="M120 108h70c4 0 6 4 6 12h-82c0-8 2-12 6-12z" fill="#e9e2d4" stroke="#c9d8e2" stroke-width="2"/>
+  <g fill="#0b2545" opacity=".7"><rect x="128" y="112" width="14" height="5" rx="2.5"/><rect x="150" y="112" width="14" height="5" rx="2.5"/><rect x="172" y="112" width="14" height="5" rx="2.5"/></g>
+  <path d="M150 150h20l-4 10h-12z" fill="#13315c"/>
+  <circle cx="96" cy="112" r="7" fill="#f2c3a2"/><path d="M89 121c0-6 3-9 7-9s7 3 7 9z" fill="#e4572e"/>
+  <circle cx="216" cy="112" r="7" fill="#a56b45"/><path d="M209 121c0-6 3-9 7-9s7 3 7 9z" fill="#37b3c9"/>
+  <path d="M26 150c54 6 108 6 156 0s76-4 116 4" stroke="#1b7f9e" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

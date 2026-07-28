@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Sport keelboat illustration">
+  <path d="M0 132h320v6H0z" fill="#1b7f9e" opacity=".25"/>
+  <path d="M158 126V14l64 112z" fill="#ffffff" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M152 14l-36 112h34z" fill="#f2f7fa" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M156 14v112" stroke="#8fa6b6" stroke-width="3"/>
+  <path d="M74 126h172c-6 18-26 26-56 26H128c-30 0-48-8-54-26z" fill="#f7f4ee" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M74 126h172l-3 8H77z" fill="#0b2545"/>
+  <path d="M146 152h20l-3 8h-14z" fill="#13315c"/>
+  <g>
+    <circle cx="102" cy="118" r="7" fill="#f2c3a2"/><path d="M95 127c0-6 3-9 7-9s7 3 7 9z" fill="#e4572e"/>
+    <circle cx="124" cy="118" r="7" fill="#a56b45"/><path d="M117 127c0-6 3-9 7-9s7 3 7 9z" fill="#37b3c9"/>
+    <circle cx="146" cy="118" r="7" fill="#f2c3a2"/><path d="M139 127c0-6 3-9 7-9s7 3 7 9z" fill="#13315c"/>
+  </g>
+  <path d="M30 148c50 6 100 6 146 0s70-4 114 4" stroke="#1b7f9e" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

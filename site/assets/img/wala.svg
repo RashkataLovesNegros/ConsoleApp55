@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Portrait illustration of Wala">
+  <defs>
+    <linearGradient id="wsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7c66b"/><stop offset="1" stop-color="#ffe9c6"/>
+    </linearGradient>
+    <linearGradient id="wsea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#166b86"/><stop offset="1" stop-color="#0b2545"/>
+    </linearGradient>
+    <clipPath id="wclip"><rect width="300" height="400"/></clipPath>
+  </defs>
+  <g clip-path="url(#wclip)">
+    <rect width="300" height="400" fill="url(#wsky)"/>
+    <circle cx="64" cy="76" r="34" fill="#fff" opacity=".6"/>
+    <path d="M0 272c46-12 74 4 116-2s76-14 114-4 70 6 70 6v128H0z" fill="url(#wsea)"/>
+    <path d="M0 300c50 6 84-8 124-4s72 12 106 6 70-10 70-10v18c-44 8-84 12-124 6s-68-10-108-4-68 8-68 8z" fill="#fff" opacity=".18"/>
+    <!-- distant catamaran -->
+    <g opacity=".7">
+      <path d="M238 266v-52l26 52z" fill="#fff"/>
+      <path d="M230 266h44l-6 8h-32z" fill="#0b2545"/>
+    </g>
+    <!-- shoulders / technical jacket -->
+    <path d="M58 400c8-64 42-98 92-98s84 34 92 98z" fill="#13315c"/>
+    <path d="M150 302l-26 8 26 90 26-90z" fill="#37b3c9"/>
+    <path d="M124 310l-8 4 14 86h12zM176 310l8 4-14 86h-12z" fill="#0b2545" opacity=".35"/>
+    <!-- neck -->
+    <path d="M133 254h34v56l-17 12-17-12z" fill="#8a5a3b"/>
+    <!-- head -->
+    <ellipse cx="150" cy="202" rx="47" ry="55" fill="#a56b45"/>
+    <!-- beard -->
+    <path d="M104 200c0 40 20 60 46 60s46-20 46-60c6 30-2 62-46 62s-52-32-46-62z" fill="#2c1c14" opacity=".9"/>
+    <path d="M122 236c8 16 48 16 56 0 2 18-10 30-28 30s-30-12-28-30z" fill="#2c1c14"/>
+    <!-- hair / short crop -->
+    <path d="M100 194c0-34 22-58 50-58s50 24 50 58c-8-22-26-32-50-32s-42 10-50 32z" fill="#2c1c14"/>
+    <!-- eyes, brows, smile -->
+    <ellipse cx="132" cy="200" rx="5" ry="6" fill="#22364c"/>
+    <ellipse cx="168" cy="200" rx="5" ry="6" fill="#22364c"/>
+    <path d="M120 186c6-6 17-6 23-1M157 185c6-5 17-5 23 1" stroke="#2c1c14" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <path d="M137 228c8 7 18 7 26 0" stroke="#f7f2ea" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M146 208c3 6 5 8 4 10h-6" stroke="#7d4d2f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- cap -->
+    <path d="M98 168c2-38 24-58 52-58s50 20 52 58z" fill="#0b2545"/>
+    <path d="M92 168h116c4 0 6 4 4 8-4 8-30 12-62 12s-58-4-62-12c-2-4 0-8 4-8z" fill="#13315c"/>
+    <circle cx="150" cy="116" r="6" fill="#37b3c9"/>
+  </g>
+</svg>

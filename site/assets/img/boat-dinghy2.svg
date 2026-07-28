@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-label="Double-handed dinghy with spinnaker illustration">
+  <path d="M0 132h320v6H0z" fill="#1b7f9e" opacity=".25"/>
+  <path d="M156 128V18l52 110z" fill="#ffffff" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M150 18l-26 110h24z" fill="#f2f7fa" stroke="#c9d8e2" stroke-width="2"/>
+  <path d="M118 126c-24-10-34-34-26-56 22 2 42 20 48 46z" fill="#f2b544" stroke="#d59a2e" stroke-width="2"/>
+  <path d="M154 18v110" stroke="#8fa6b6" stroke-width="3"/>
+  <path d="M92 128h140c-8 16-24 24-48 24h-40c-26 0-44-8-52-24z" fill="#0b2545"/>
+  <path d="M92 128h140l-4 8H96z" fill="#e4572e"/>
+  <circle cx="118" cy="120" r="8" fill="#a56b45"/>
+  <path d="M110 130c0-7 4-11 8-11s8 4 8 11z" fill="#37b3c9"/>
+  <circle cx="142" cy="121" r="8" fill="#f2c3a2"/>
+  <path d="M134 130c0-7 4-10 8-10s8 3 8 10z" fill="#e4572e"/>
+  <path d="M40 144c40 8 90 8 130 2s70-6 110 4" stroke="#1b7f9e" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing — VW Sailing</title>
+<meta name="description" content="€70 per day, €500 for the full training. Per-boat rates, camp prices, group discounts and an instant quote calculator.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div id="announce"></div>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>⚓ Learn to sail with Victoria &amp; Wala — beginners welcome, every season</span>
+    <span><a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a> · <a href="mailto:hello@vwsailing.com" data-setting="email">hello@vwsailing.com</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">VW</span>
+      <span><span class="brand__name" data-setting="schoolName">VW Sailing</span><span class="brand__tag">Victoria &amp; Wala</span></span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="training.html">Training</a>
+      <a href="boats.html">Boats</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="camps.html">Camps</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle title="Switch light / dark" aria-label="Switch light or dark theme">☾</button>
+      <button class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+      <a class="btn btn--primary btn--sm" href="contact.html">Book a lesson</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--sun)">Pricing</span>
+    <h1>€<span data-setting="dayRate">70</span> a day · €<span data-setting="fullCourse">500</span> full training</h1>
+    <p>Everything is included in the price: the boat, the sails, the wetsuit, the safety cover and the coach. What you see is what you pay.</p>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------------ tabs -->
+<section class="section">
+  <div class="wrap">
+    <div class="center" style="margin-bottom:1.75rem">
+      <div class="tabs" data-tabs="pricing" role="tablist" style="display:inline-flex">
+        <button data-tab="courses" aria-selected="true" role="tab">Courses</button>
+        <button data-tab="boats" aria-selected="false" role="tab">By boat</button>
+        <button data-tab="camps" aria-selected="false" role="tab">Camps</button>
+        <button data-tab="extras" aria-selected="false" role="tab">Extras &amp; discounts</button>
+      </div>
+    </div>
+
+    <!-- courses -->
+    <div class="tabpanel" data-tabpanel="courses" data-group="pricing" role="tabpanel">
+      <div class="grid grid--3" id="packages"></div>
+      <p class="center muted" style="margin-top:1.5rem;font-size:.92rem">Prices are per person. Pay 30% to hold your dates, the rest on the first morning.</p>
+    </div>
+
+    <!-- by boat -->
+    <div class="tabpanel" data-tabpanel="boats" data-group="pricing" role="tabpanel" hidden>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Boat</th><th>Level</th><th>Crew</th><th class="num">Per day</th><th class="num">Full course</th></tr></thead>
+          <tbody id="boat-price-table"></tbody>
+        </table>
+      </div>
+      <p class="center muted" style="margin-top:1.25rem;font-size:.92rem">The 420 / 470 double-hander is our standard boat — it is the one the €70 and €500 headline prices refer to. <a href="boats.html">More about each boat →</a></p>
+    </div>
+
+    <!-- camps -->
+    <div class="tabpanel" data-tabpanel="camps" data-group="pricing" role="tabpanel" hidden>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Camp</th><th>Where</th><th>When</th><th>Nights</th><th class="num">Price</th></tr></thead>
+          <tbody>
+            <tr><td><b>Junior Summer Camp</b><br><span class="muted" style="font-size:.85rem">Ages 8–14</span></td><td>Varna, Bulgaria</td><td>6–12 Jul 2026</td><td>6</td><td class="num">€690</td></tr>
+            <tr><td><b>Adult Intensive Week</b><br><span class="muted" style="font-size:.85rem">Ages 18+</span></td><td>Lefkada, Greece</td><td>17–23 Aug 2026</td><td>6</td><td class="num">€890</td></tr>
+            <tr><td><b>Regatta Racing Camp</b><br><span class="muted" style="font-size:.85rem">Ages 15+</span></td><td>Split, Croatia</td><td>5–11 Sep 2026</td><td>6</td><td class="num">€1,150</td></tr>
+            <tr><td><b>Family Camp</b><br><span class="muted" style="font-size:.85rem">All ages</span></td><td>Göcek, Türkiye</td><td>11–17 Oct 2026</td><td>6</td><td class="num">€1,450<br><span class="muted" style="font-size:.8rem">per family of 4</span></td></tr>
+            <tr><td><b>Winter Sun Camp</b><br><span class="muted" style="font-size:.85rem">Ages 18+</span></td><td>Tortola, BVI</td><td>18–25 Jan 2027</td><td>7</td><td class="num">€1,980</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="center muted" style="margin-top:1.25rem;font-size:.92rem">Camp prices include accommodation, meals as listed, coaching and boat use. Flights are not included. <a href="camps.html">Full camp details →</a></p>
+    </div>
+
+    <!-- extras -->
+    <div class="tabpanel" data-tabpanel="extras" data-group="pricing" role="tabpanel" hidden>
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Add-ons</h3>
+          <div class="table-wrap" style="border:0"><table style="min-width:0"><tbody>
+            <tr><td>Extra day added to any course</td><td class="num">€60</td></tr>
+            <tr><td>Private 1-to-1 coaching</td><td class="num">€120 / day</td></tr>
+            <tr><td>Video analysis session</td><td class="num">€45</td></tr>
+            <tr><td>Own-boat coaching (we come to you)</td><td class="num">€140 / day</td></tr>
+            <tr><td>Skipper theory evening course (6 × 2 h)</td><td class="num">€180</td></tr>
+            <tr><td>Corporate team day, keelboat, up to 8</td><td class="num">€780</td></tr>
+            <tr><td>Gift voucher — one taster day</td><td class="num">€70</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="card">
+          <h3>Discounts</h3>
+          <ul class="checklist">
+            <li><b>−5%</b> for groups of 3–5 people</li>
+            <li><b>−10%</b> for groups of 6 or more</li>
+            <li><b>−10%</b> on taster bookings of 5 days or more</li>
+            <li><b>−10%</b> early bird on camps booked before 1 May</li>
+            <li><b>−15%</b> for students and under-18s on day rates</li>
+            <li><b>Free</b> re-sail day within 12 months of finishing the full training</li>
+          </ul>
+          <h3 style="margin-top:1.5rem">Payment &amp; cancellation</h3>
+          <p class="muted" style="font-size:.92rem;margin:0">30% deposit to reserve, balance on the first day. Free cancellation up to 14 days before; inside 14 days we move you to another date at no cost. Weather cancellations are always rescheduled or refunded.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ----------------------------------------------------------- calculator -->
+<section class="section" style="background:var(--sand)" id="calculator">
+  <div class="wrap">
+    <div class="center" style="margin-bottom:2rem">
+      <span class="eyebrow">Instant quote</span>
+      <h2>What will it cost me?</h2>
+      <p class="lead">Pick a course, a boat and how many of you there are. Discounts are applied automatically.</p>
+    </div>
+    <div class="split" style="align-items:start">
+      <form class="card" id="calc">
+        <div class="field">
+          <label for="calc-package">Course</label>
+          <select id="calc-package">
+            <option value="taster">Taster day(s)</option>
+            <option value="full">Full training</option>
+            <option value="private">Private 1-to-1 coaching</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="calc-boat">Boat</label>
+          <select id="calc-boat"></select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="calc-days">Days</label>
+            <input id="calc-days" type="number" min="1" max="30" value="1">
+            <p class="hint">Fixed by the syllabus for the full training.</p>
+          </div>
+          <div class="field">
+            <label for="calc-people">People</label>
+            <input id="calc-people" type="number" min="1" max="12" value="1">
+            <p class="hint">3+ get 5%, 6+ get 10% off.</p>
+          </div>
+        </div>
+      </form>
+      <div id="calc-out"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap" style="max-width:860px">
+    <div class="center" style="margin-bottom:1.75rem">
+      <span class="eyebrow">Before you book</span>
+      <h2>Frequently asked</h2>
+    </div>
+    <div class="accordion" id="faq"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:#fff">
+          <span class="brand__mark">VW</span>
+          <span><span class="brand__name" data-setting="schoolName">VW Sailing</span><span class="brand__tag" style="color:#8fb4cc">Victoria &amp; Wala</span></span>
+        </div>
+        <p style="font-size:.92rem;margin-top:.8rem;max-width:34ch">Sailing lessons, camps and skipper training since 2016. Home port <span data-setting="baseCity">Varna, Bulgaria</span>.</p>
+      </div>
+      <div><h4>Learn</h4><ul>
+        <li><a href="training.html">Training programme</a></li>
+        <li><a href="boats.html">Our boats</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="camps.html">Camps</a></li>
+      </ul></div>
+      <div><h4>Sail with us</h4><ul>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact.html">Sign up</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="admin.html">Team login</a></li>
+      </ul></div>
+      <div>
+        <h4>Course dates by email</h4>
+        <p style="font-size:.9rem">New dates, camp openings and last-minute places. About one email a month.</p>
+        <form data-newsletter style="display:flex;gap:.5rem;flex-wrap:wrap">
+          <input type="email" required placeholder="you@example.com" aria-label="Your email" style="flex:1;min-width:170px">
+          <button class="btn btn--primary btn--sm" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> VW Sailing. All rights reserved.</span>
+      <span><a href="mailto:hello@vwsailing.com" data-setting="email">hello@vwsailing.com</a> · <a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our boats — VW Sailing</title>
+<meta name="description" content="Eight boats to learn on, from an Optimist at €55 a day to a 40 ft racing yacht. Day rates and full-course prices for every class.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div id="announce"></div>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>⚓ Learn to sail with Victoria &amp; Wala — beginners welcome, every season</span>
+    <span><a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a> · <a href="mailto:hello@vwsailing.com" data-setting="email">hello@vwsailing.com</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">VW</span>
+      <span><span class="brand__name" data-setting="schoolName">VW Sailing</span><span class="brand__tag">Victoria &amp; Wala</span></span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="training.html">Training</a>
+      <a href="boats.html">Boats</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="camps.html">Camps</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle title="Switch light / dark" aria-label="Switch light or dark theme">☾</button>
+      <button class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">☰</button>
+      <a class="btn btn--primary btn--sm" href="contact.html">Book a lesson</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--sun)">The fleet</span>
+    <h1>Eight boats, one for every stage</h1>
+    <p>Each class has its own day rate and its own full-course price. Not sure which is right for you? Start with the 420 — it is where most people begin.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="chip-row">
+      <button class="chip" data-boat-filter="all" aria-pressed="true">All boats</button>
+      <button class="chip" data-boat-filter="beginner" aria-pressed="false">Beginner friendly</button>
+      <button class="chip" data-boat-filter="intermediate" aria-pressed="false">Intermediate</button>
+      <button class="chip" data-boat-filter="advanced" aria-pressed="false">Advanced</button>
+    </div>
+    <div class="grid grid--3" id="boats"></div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="center" style="margin-bottom:2rem">
+      <span class="eyebrow">Side by side</span>
+      <h2>Every boat, every price</h2>
+      <p class="lead">Prices are per person and include the boat, all equipment and coaching.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Boat</th><th>Level</th><th>Crew</th><th class="num">Per day</th><th class="num">Full course</th></tr></thead>
+        <tbody id="boat-price-table"></tbody>
+      </table>
+    </div>
+    <p class="center muted" style="margin-top:1.25rem;font-size:.9rem">Group of three or more? Discounts are applied automatically — try the <a href="pricing.html#calculator">quote calculator</a>.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>Want to try before you commit?</h2>
+        <p>A taster day on any boat costs the day rate, and it counts towards the full course if you continue.</p>
+      </div>
+      <a class="btn btn--primary" style="background:#fff;color:var(--navy)" href="contact.html">Book a taster day</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:#fff">
+          <span class="brand__mark">VW</span>
+          <span><span class="brand__name" data-setting="schoolName">VW Sailing</span><span class="brand__tag" style="color:#8fb4cc">Victoria &amp; Wala</span></span>
+        </div>
+        <p style="font-size:.92rem;margin-top:.8rem;max-width:34ch">Sailing lessons, camps and skipper training since 2016. Home port <span data-setting="baseCity">Varna, Bulgaria</span>.</p>
+      </div>
+      <div><h4>Learn</h4><ul>
+        <li><a href="training.html">Training programme</a></li>
+        <li><a href="boats.html">Our boats</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="camps.html">Camps</a></li>
+      </ul></div>
+      <div><h4>Sail with us</h4><ul>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact.html">Sign up</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="admin.html">Team login</a></li>
+      </ul></div>
+      <div>
+        <h4>Course dates by email</h4>
+        <p style="font-size:.9rem">New dates, camp openings and last-minute places. About one email a month.</p>
+        <form data-newsletter style="display:flex;gap:.5rem;flex-wrap:wrap">
+          <input type="email" required placeholder="you@example.com" aria-label="Your email" style="flex:1;min-width:170px">
+          <button class="btn btn--primary btn--sm" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> VW Sailing. All rights reserved.</span>
+      <span><a href="mailto:hello@vwsailing.com" data-setting="email">hello@vwsailing.com</a> · <a href="tel:+359885550142" data-setting="phone">+359 88 555 0142</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

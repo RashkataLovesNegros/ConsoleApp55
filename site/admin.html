@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin — VW Sailing</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- ---------------------------------------------------------------- login -->
+<div class="login-screen" id="login">
+  <div class="login-card">
+    <div class="brand" style="margin-bottom:1.25rem">
+      <span class="brand__mark">VW</span>
+      <span><span class="brand__name">VW Sailing</span><span class="brand__tag">Team area</span></span>
+    </div>
+    <h2 style="font-size:1.45rem">Sign in</h2>
+    <p class="muted" style="font-size:.92rem">Messages, bookings, camps and pricing for Victoria &amp; Wala.</p>
+    <form id="login-form">
+      <div class="field">
+        <label for="login-pass">Password</label>
+        <input id="login-pass" type="password" autocomplete="current-password" autofocus>
+        <p class="error" id="login-error">Wrong password — try again.</p>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit">Open the panel</button>
+    </form>
+    <div class="notice" style="margin-top:1.25rem;font-size:.83rem">
+      Demo password: <b>vwsail2026</b> — change it under Settings. This panel keeps its data in this browser only; it is not a substitute for a server-side login.
+    </div>
+    <p style="margin:1rem 0 0"><a href="index.html" style="font-size:.9rem">← Back to the website</a></p>
+  </div>
+</div>
+
+<!-- ------------------------------------------------------------------ app -->
+<div class="admin-shell" id="app" hidden>
+  <aside class="admin-side">
+    <a class="brand" href="index.html" style="color:#fff">
+      <span class="brand__mark">VW</span>
+      <span><span class="brand__name">VW Sailing</span><span class="brand__tag">Admin panel</span></span>
+    </a>
+    <nav class="admin-nav" aria-label="Admin sections">
+      <button data-view="dashboard" aria-current="true"><span aria-hidden="true">📊</span> Dashboard</button>
+      <button data-view="messages"><span aria-hidden="true">✉️</span> Messages <span class="count hidden">0</span></button>
+      <button data-view="bookings"><span aria-hidden="true">🧭</span> Bookings</button>
+      <button data-view="camps"><span aria-hidden="true">🏕</span> Camps</button>
+      <button data-view="subscribers"><span aria-hidden="true">📮</span> Mailing list</button>
+      <button data-view="pricing"><span aria-hidden="true">💶</span> Pricing</button>
+      <button data-view="settings"><span aria-hidden="true">⚙️</span> Settings</button>
+    </nav>
+    <div style="margin-top:1.5rem;display:grid;gap:.4rem">
+      <button class="btn btn--ghost btn--sm" id="theme-toggle" style="background:transparent;color:#cfe3ee;border-color:rgba(255,255,255,.25)">Light / dark</button>
+      <button class="btn btn--ghost btn--sm" id="logout" style="background:transparent;color:#cfe3ee;border-color:rgba(255,255,255,.25)">Sign out</button>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-head" id="admin-head"></div>
+    <div id="admin-body"></div>
+  </main>
+</div>
+
+<dialog id="dialog"></dialog>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>
