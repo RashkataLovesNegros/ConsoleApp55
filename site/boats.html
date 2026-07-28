@@ -58,7 +58,7 @@
       <button class="chip" data-boat-filter="intermediate" aria-pressed="false">Intermediate</button>
       <button class="chip" data-boat-filter="advanced" aria-pressed="false">Advanced</button>
     </div>
-    <div class="grid grid--3" id="boats"></div>
+    <div class="grid grid--3" data-render="boats"></div>
   </div>
 </section>
 
@@ -72,7 +72,7 @@
     <div class="table-wrap">
       <table>
         <thead><tr><th>Boat</th><th>Level</th><th>Crew</th><th class="num">Per day</th><th class="num">Full course</th></tr></thead>
-        <tbody id="boat-price-table"></tbody>
+        <tbody data-render="boat-table"></tbody>
       </table>
     </div>
     <p class="center muted" style="margin-top:1.25rem;font-size:.9rem">Group of three or more? Discounts are applied automatically — try the <a href="pricing.html#calculator">quote calculator</a>.</p>

@@ -33,7 +33,29 @@
   --wrap: 1160px;
 }
 
-[data-theme="dark"] {
+/* Dark tokens are declared twice on purpose: once so the OS preference works
+   before any JavaScript runs, once so an explicit data-theme always wins.
+   Keep the two blocks in sync. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #071726;
+    --surface: #0e2437;
+    --surface-2: #123049;
+    --text: #e8f1f8;
+    --text-soft: #9fb4c7;
+    --line: #1d3d58;
+    --sand: #0e2437;
+    --sand-2: #123049;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .35);
+    --shadow-lg: 0 24px 60px rgba(0, 0, 0, .5);
+    --accent: var(--sea-light);
+    --accent-ink: #04222f;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
   --bg: #071726;
   --surface: #0e2437;
   --surface-2: #123049;
@@ -47,6 +69,8 @@
   --accent: var(--sea-light);
   --accent-ink: #04222f;
 }
+
+:root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
 
@@ -202,13 +226,14 @@ p { margin: 0 0 1rem; }
   background: linear-gradient(165deg, var(--navy) 0%, var(--navy-2) 45%, var(--sea) 120%);
   color: #fff;
 }
+/* The wave that meets the page below is masked, not filled, so it follows
+   --bg in either theme. */
 .hero::after {
   content: ""; position: absolute; inset: auto 0 -2px 0; height: 90px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath fill='%23fbf9f5' d='M0 55c120 25 260 30 420 12s280-40 420-30 300 45 420 40 180-12 180-12V90H0z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
+  background: var(--bg);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M0 55c120 25 260 30 420 12s280-40 420-30 300 45 420 40 180-12 180-12V90H0z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M0 55c120 25 260 30 420 12s280-40 420-30 300 45 420 40 180-12 180-12V90H0z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
   pointer-events: none;
-}
-[data-theme="dark"] .hero::after {
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath fill='%23071726' d='M0 55c120 25 260 30 420 12s280-40 420-30 300 45 420 40 180-12 180-12V90H0z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
 }
 .hero .wrap { position: relative; z-index: 1; padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(5rem, 9vw, 7rem); }
 .hero__grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }

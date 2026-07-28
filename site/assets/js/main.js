@@ -8,13 +8,27 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+  /* Render targets are marked with data-render rather than an id so the same
+     block (prices, FAQ, the boat table) can appear on more than one page. */
+  const hosts = (name) => $$(`[data-render="${name}"]`);
+  const paint = (name, html) => { hosts(name).forEach((h) => { h.innerHTML = html; }); };
+
+  /* Images resolve through a map when the site is bundled into a single file
+     (data URIs), and straight through otherwise. */
+  const img = (path) => (window.VW_IMG && window.VW_IMG[path]) || path;
+
+  /* Link parameters come from the query string, or from the hash when the
+     bundled build is routing (#/contact?boat=catamaran). */
+  const params = () => new URLSearchParams(
+    location.hash.includes('?') ? location.hash.split('?')[1] : location.search.slice(1));
+
   /* ------------------------------------------------------------ chrome -- */
 
   function theme() {
     const saved = localStorage.getItem('vw-theme');
+    const preset = document.documentElement.dataset.theme;   // set by a host page
     const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches;
-    const mode = saved || (prefersDark ? 'dark' : 'light');
-    document.documentElement.dataset.theme = mode;
+    document.documentElement.dataset.theme = saved || preset || (prefersDark ? 'dark' : 'light');
     $$('[data-theme-toggle]').forEach((btn) => {
       const paint = () => { btn.textContent = document.documentElement.dataset.theme === 'dark' ? '☀' : '☾'; };
       paint();
@@ -106,9 +120,8 @@
   /* ------------------------------------------------------------ renders -- */
 
   function renderPackages() {
-    const host = $('#packages');
-    if (!host) return;
-    host.innerHTML = VW.packages().map((p) => `
+    if (!hosts('packages').length) return;
+    paint('packages', VW.packages().map((p) => `
       <article class="card price-card reveal ${p.featured ? 'price-card--featured' : ''}">
         ${p.featured ? '<span class="price-card__tag">Most popular</span>' : ''}
         <h3>${esc(p.name)}</h3>
@@ -116,19 +129,18 @@
         <div class="price">${money(p.price)} <small>${esc(p.unit)}</small></div>
         <ul class="checklist">${p.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>
         <a class="btn ${p.featured ? 'btn--primary' : 'btn--ghost'}" href="contact.html?package=${p.id}">Book ${esc(p.name)}</a>
-      </article>`).join('');
+      </article>`).join(''));
     reveal();
   }
 
   function renderBoats() {
-    const host = $('#boats');
-    if (!host) return;
+    if (!hosts('boats').length) return;
     const draw = (filter) => {
       const list = VW.boats().filter((b) => filter === 'all' || b.level.toLowerCase().includes(filter));
-      host.innerHTML = list.map((b) => `
+      paint('boats', list.map((b) => `
         <article class="card reveal ${b.featured ? 'price-card--featured' : ''}" id="boat-${b.id}">
           ${b.featured ? '<span class="price-card__tag">Our standard</span>' : ''}
-          <div class="boat-card__art"><img src="assets/img/${b.art}" alt="${esc(b.name)} illustration" width="320" height="160" loading="lazy"></div>
+          <div class="boat-card__art"><img src="${img('assets/img/' + b.art)}" alt="${esc(b.name)} illustration" width="320" height="160" loading="lazy"></div>
           <span class="eyebrow">${esc(b.class)}</span>
           <h3>${esc(b.name)}</h3>
           <p class="muted" style="font-size:.93rem">${esc(b.blurb)}</p>
@@ -143,7 +155,7 @@
             <span style="margin-left:auto" class="muted">Full course (${b.courseDays} d) <strong style="font-size:1.05rem;color:var(--text)">${money(b.course)}</strong></span>
           </div>
           <a class="btn btn--ghost btn--sm" style="margin-top:1rem" href="contact.html?boat=${b.id}">Enquire about this boat</a>
-        </article>`).join('');
+        </article>`).join(''));
       reveal();
     };
     draw('all');
@@ -156,27 +168,25 @@
   }
 
   function renderBoatTable() {
-    const host = $('#boat-price-table');
-    if (!host) return;
-    host.innerHTML = VW.boats().map((b) => `
+    if (!hosts('boat-table').length) return;
+    paint('boat-table', VW.boats().map((b) => `
       <tr>
         <td><b>${esc(b.name)}</b><br><span class="muted" style="font-size:.85rem">${esc(b.class)}</span></td>
         <td>${esc(b.level)}</td>
         <td>${esc(b.crew)}</td>
         <td class="num">${money(b.day)}</td>
         <td class="num">${money(b.course)}<br><span class="muted" style="font-size:.8rem">${b.courseDays} days</span></td>
-      </tr>`).join('');
+      </tr>`).join(''));
   }
 
   function renderLocations() {
-    const host = $('#locations');
-    if (!host) return;
+    if (!hosts('locations').length) return;
     const search = $('#loc-search');
     const draw = () => {
       const q = (search?.value || '').trim().toLowerCase();
       const list = VW.locations().filter((l) =>
         !q || `${l.city} ${l.country} ${l.region}`.toLowerCase().includes(q));
-      host.innerHTML = list.length ? list.map((l) => `
+      paint('locations', list.length ? list.map((l) => `
         <article class="card reveal" id="${l.id}">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem">
             <div>
@@ -194,7 +204,7 @@
           </div>
           <ul>${l.highlights.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
           <a class="btn btn--ghost btn--sm" style="margin-top:1rem" href="contact.html?location=${l.id}">Sail here</a>
-        </article>`).join('') : '<p class="muted">No location matches that search.</p>';
+        </article>`).join('') : '<p class="muted">No location matches that search.</p>');
       reveal();
     };
     draw();
@@ -202,9 +212,8 @@
   }
 
   function renderCamps() {
-    const host = $('#camps');
-    if (!host) return;
-    host.innerHTML = VW.camps().map((c) => {
+    if (!hosts('camps').length) return;
+    paint('camps', VW.camps().map((c) => {
       const left = c.spots - c.taken;
       const pct = Math.round((c.taken / c.spots) * 100);
       return `
@@ -228,27 +237,25 @@
         <a class="btn ${left > 0 ? 'btn--primary' : 'btn--ghost'} btn--block" style="margin-top:.6rem" href="contact.html?camp=${c.id}">
           ${left > 0 ? 'Reserve a place' : 'Join waiting list'}</a>
       </article>`;
-    }).join('');
+    }).join(''));
     reveal();
   }
 
   function renderReviews() {
-    const host = $('#reviews');
-    if (!host) return;
-    host.innerHTML = VW_DEFAULTS.reviews.map((r) => `
+    if (!hosts('reviews').length) return;
+    paint('reviews', VW_DEFAULTS.reviews.map((r) => `
       <figure class="quote reveal" style="margin:0">
         <div class="stars" aria-label="${r.stars} out of 5">${'★'.repeat(r.stars)}</div>
         <p>“${esc(r.text)}”</p>
         <footer>— ${esc(r.name)} · ${esc(r.course)}</footer>
-      </figure>`).join('');
+      </figure>`).join(''));
     reveal();
   }
 
   function renderFaq() {
-    const host = $('#faq');
-    if (!host) return;
-    host.innerHTML = VW_DEFAULTS.faq.map((f) => `
-      <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('');
+    if (!hosts('faq').length) return;
+    paint('faq', VW_DEFAULTS.faq.map((f) => `
+      <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join(''));
   }
 
   /* --------------------------------------------------------- calculator -- */
@@ -319,22 +326,27 @@
     if (campSel) campSel.insertAdjacentHTML('beforeend',
       VW.camps().map((c) => `<option value="${c.id}">${esc(c.name)} — ${esc(c.dates)}</option>`).join(''));
 
-    // Prefill from the query string (?package=full&boat=…&camp=…&location=…).
-    const params = new URLSearchParams(location.search);
+    // Prefill from the link that brought them here
+    // (?package=full&boat=…&camp=…&location=…).
     const setIf = (sel, val) => { const el = $(sel, form); if (el && val && [...el.options].some((o) => o.value === val)) el.value = val; };
-    if (params.get('camp')) { setIf('#f-topic', 'Camp'); setIf('#f-camp', params.get('camp')); }
-    if (params.get('package')) setIf('#f-topic', { taster: 'Taster Day', full: 'Full Training', private: 'Private Coaching' }[params.get('package')] || 'Full Training');
-    setIf('#f-boat', params.get('boat'));
-    setIf('#f-location', params.get('location'));
-    if (params.get('people')) $('#f-people', form).value = params.get('people');
-    if (params.get('days')) { const d = $('#f-days', form); if (d) d.value = params.get('days'); }
+    const applyParams = () => {
+      const q = params();
+      if (q.get('camp')) { setIf('#f-topic', 'Camp'); setIf('#f-camp', q.get('camp')); }
+      if (q.get('package')) setIf('#f-topic', { taster: 'Taster Day', full: 'Full Training', private: 'Private Coaching' }[q.get('package')] || 'Full Training');
+      setIf('#f-boat', q.get('boat'));
+      setIf('#f-location', q.get('location'));
+      if (q.get('people')) $('#f-people', form).value = q.get('people');
+      if (q.get('days')) { const d = $('#f-days', form); if (d) d.value = q.get('days'); }
+      showCamp();
+    };
+    window.VW_applyContactParams = applyParams;
 
     const showCamp = () => {
       const isCamp = $('#f-topic', form).value === 'Camp';
       $('#camp-field', form).classList.toggle('hidden', !isCamp);
     };
     $('#f-topic', form).addEventListener('change', showCamp);
-    showCamp();
+    applyParams();
 
     const emailOk = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 
